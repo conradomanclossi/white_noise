@@ -1,6 +1,8 @@
+
+
 # Flutter White Noise Music Player App UI | Speed Code
 
-A new Open Source Flutter project.
+A new Open Source Flutter white noise music player app UI.
 
 #### Design Credits: https://dribbble.com/shots/6730530-White-Noise
 
